@@ -12,11 +12,6 @@ Aprende a desarrollar un sistema **CRUD** utilizando **Python ğŸ** y **MySQL ğ
 
 ![Lista de Empleados](my-app/static/assets/img/list_empleado.jpeg)
 
-![Avatar](my-app/static/assets/img/avatar.png)
-
-![Logo](my-app/static/assets/img/logo.png)
-
-![Favicon](my-app/static/assets/img/favicon.ico)
 
 ---
 
