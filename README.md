@@ -4,23 +4,19 @@ Aprende a desarrollar un sistema **CRUD** utilizando **Python 🐍** y **MySQL �
 
 ## Vista previa 🗃
 
-![Dashboard Login](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/Dashboard-python-login-urian-viera.png)
+![Dashboard Login](my-app/static/assets/img/login.jpg)
 
-![Crear Usuario](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/dashboard-python-crear-user-urian-viera.png)
+![Crear Usuario](my-app/static/assets/img/new_empleado.jpeg)
 
-![Recuperar Contraseña](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/dashboard-python-recuperar-clave-urian-viera.png)
+![Panel Principal](my-app/static/assets/img/inicio.jpeg)
 
-![Panel Principal](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/dashborad-python-home-urian-viera.png)
+![Lista de Empleados](my-app/static/assets/img/list_empleado.jpeg)
 
-![Registrar Cliente](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/dashboard-python-registrar-cliente-urian-viera.png)
+![Avatar](my-app/static/assets/img/avatar.png)
 
-![Lista de Empleados](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/dashboard-python-lista-empleados-urian-viera.png)
+![Logo](my-app/static/assets/img/logo.png)
 
-![Lista de Usuarios](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/dashboard-python-lista-usuarios-urian-viera.png)
-
-![Editar Perfil](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/dashboard-python-editar-perfil-urian-viera.png)
-
-![Reporte de Empleados](https://raw.githubusercontent.com/urian121/imagenes-proyectos-github/master/dashboard-python-reporte-empleados-urian-viera.png)
+![Favicon](my-app/static/assets/img/favicon.ico)
 
 ---
 
